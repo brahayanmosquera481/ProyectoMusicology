@@ -18,6 +18,7 @@ header {
 .hero {
     background-image:url(../accents/images/background.png);
     background-size: cover;
+    font-size: large;
     background-position: center;
     height: 600px;
     min-width: 80vh;
@@ -25,14 +26,19 @@ header {
     justify-content: flex-end;
     padding: 45px;
     display: flex; 
+    color: white;
+    
+
 
 } 
 .hero-content {
     max-width: 500px;
+    margin: 0 0 100px 10px;
     
    
 }
 .hero button {
+
     display: inline-block;
     margin-top: 10px;;
     padding: 10px;
@@ -123,7 +129,7 @@ header {
 }
 footer {
     
-    padding: 20px;
+    padding: 40px;
     background-color: #ff6000;
     text-align: center;
     color: white;
